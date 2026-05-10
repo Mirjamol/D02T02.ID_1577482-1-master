@@ -1,12 +1,20 @@
 #include <stdio.h>
 
-int sum(int a, int b);
+int main(void) {
+    int a;
+    int b;
 
-int main()
-{
+    if (scanf("%d %d", &a, &b) != 2) {
+        printf("n/a");
+    } else {
+        printf("%d %d %d ", a + b, a - b, a * b);
+
+        if (b == 0) {
+            printf("n/a");
+        } else {
+            printf("%d", a / b);
+        }
+    }
+
     return 0;
-}
-
-int sum(int a, int b){
-    return (2 * a * b) / (a - b);
 }
